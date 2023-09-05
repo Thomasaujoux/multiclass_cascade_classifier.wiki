@@ -1,6 +1,0 @@
-# Documentation - Model
-
-## Architecture
-
-
-            

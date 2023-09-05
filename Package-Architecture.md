@@ -30,7 +30,7 @@ This module contains the functions that run the process for each command. They r
 
 The other modules contain the functions called by Scripts.py. The functions have been grouped by purpose.
 
-| Module                     | Métier                                                   |
+| Module                     | Target                                                   |
 | -------------------------- | -------------------------------------------------------- |
 | ClassifierHelper.py        | Loading and saving classifiers                           |
 | PreProcessing.py           | Data standardisation                                     |

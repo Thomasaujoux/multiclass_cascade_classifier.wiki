@@ -1,4 +1,4 @@
-# Wiki : Multiclass Cascade Classifier package
+# Multiclass Cascade Classifier package
 
 Unless otherwise stated, this documentation is aimed in particular at people familiar with Python.
 

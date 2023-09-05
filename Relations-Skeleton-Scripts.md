@@ -18,7 +18,7 @@ The [commands] call the functions in the [*Skeleton.py*] module.
 
 ### _split_
 
-| **Fonctions scripts utilisées** | **Rôle**                    |
+| **Script functions used**       | **Goal**                    |
 |---------------------------------|-----------------------------|
 | _check_split_                   | Checking variables          |
 | _load_data_                     | Loading Data                |
@@ -29,26 +29,27 @@ The [commands] call the functions in the [*Skeleton.py*] module.
 
 | **Fonctions scripts utilisées** | **Rôle**                                    | **Note**                                                                                                                         |
 |---------------------------------|---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| _check_train_                   | Vérification des variables                  |                                                                                                                                  |
-| _load_data_                     | Chargement des données                      |                                                                                                                                  |
-| _check_classifiers_train_       | Vérification des classifieurs               | Si un fichier _yaml_ d'hyperparamètres pour les classifieurs famille est fourni, vérifie si tous les secteurs y sont renseignés. |
-| _prepare_data_                  | Préparation des données                     | Prétraitement et vectorisation                                                    |
-| _select_hyperparameters_        | Sélection et/ou lecture des hyperparamètres | Lecture si fichier _yaml_ renseigné, sélection sinon.                                                                            |
-| _save_hyperparameters_          | Sauvegarde des hyperparamètres sélectionnés | Dans deux fichiers _yaml_.                                                                                                       |
-| _train_data_                    | Entraînement des classifieurs               |                                                                                                                                  |
-| _save_classifiers_              | Sauvegarde des classifieurs                 | Fichiers _joblib_                                                                                                                |
+| _check_train_                   | Checking variables                          |                                                                                                                                  |
+| _load_data_                     | Loading data                                |  
+| _prepro_                        | Formalising data                            |                                                                                             
+| _check_classifiers_train_       | Verification of classifiers                 | If a _yaml_ file of hyperparameters for family classifiers is supplied, check that all the sectors are filled in. |
+| _prepare_data_                  | Data preparation                            | Pre-processing and vectorisation.                                                    |
+| _select_hyperparameters_        | Select and/or read hyperparameters          | Read if _yaml_ file is filled in, otherwise select.                                                                          |
+| _save_hyperparameters_          | Saving selected hyperparameters             | In two _yaml_ files.                                                                                                     |
+| _train_data_                    | Training classifiers                        |                                                                                                                                  |
+| _save_classifiers_              | Saving the classifiers                      | _joblib_ files                                                                                                                 |
 
 ### _test_
 
-| **Fonctions scripts utilisées** | **Rôle**                         | **Note**                                                                           |
+| **Script functions used** | **Role** | **Note** |
 |---------------------------------|----------------------------------|------------------------------------------------------------------------------------|
-| _check_test_                    | Vérification des variables       |                                                                                    |
-| _load_data_                     | Chargement des données           | Fichier _csv_.                                                                     |
-| _prepare_data_                  | Préparation des données          | Prétraitement et vectorisation                                                     |
-| _check_classifiers_test_        | Vérification des classifieurs    | Vérifie que les secteurs et familles du jeu de test puissent être toutes prédites. |
-| _test_data_                     | Prédiction des secteurs/familles |                                                                                    |
-| _test_metrics_                  | Génération de métriques          | Accuracy, rapports de classification, matrices de confusion...                     |
-| _save_data_                     | Sauvegarde des données           | Fichier _csv_.                                                                     |
+| _check_test_ | Checking variables | |
+| _load_data_ | Loading Data | File _csv_.                                                                     |
+| _prepare_data_  | Prepare data | Preprocessing and vectorisation
+| _check_classifiers_test_ | Verification of classifiers | Verifies that the sectors and families in the test set can all be predicted. |
+| _test_data_ | Prediction of sectors/families |
+| _test_metrics_ | Generation of metrics                     |Accuracy, classification ratios, confusion matrices...
+| _save_data_ | Save data | File _csv_.                                                                     |
 
 ### _predict_
 
@@ -60,3 +61,13 @@ The [commands] call the functions in the [*Skeleton.py*] module.
 | _predict_data_                  | Prédiction des secteurs/familles |                                                                      |
 | _add_flags_                     | Ajout d'un drapeau               | "A vérifier" si les probabilités sont en dessous d'un certain seuil. |
 | _save_data_                     | Sauvegarde des données           | Fichier _csv_.                                                       |
+
+
+| **Script functions used** | **Role** | **Note** |
+|---------------------------------|----------------------------------|----------------------------------------------------------------------|
+| _check_predict_ | Checking variables | |
+| Load_data_ | File _csv_.                                                       |
+| Prepare_data_ | Preprocessing and vectorisation |
+| _predict_data_ | Prediction of sectors/families |
+| _add_flags_ | Add a "To be checked" flag if probabilities are below a certain threshold. |
+| _save_data_ | Save data | File _csv_.                                                       |

@@ -4,7 +4,7 @@ Unless otherwise stated, this documentation is aimed in particular at people fam
 
 ## First phase: the model
 
-- [Model documentation (v 0.1)](Model documentation)
+- [Model documentation (v 0.1)](Model-documentation)
 
 ## Second phase: the library
 

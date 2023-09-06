@@ -64,8 +64,8 @@ The training may or may not include the selection of hyperparameters using cross
 | Option | Type | Default | Optional | Definition |
 | ------------------------- | -------------- | ----------------- | -------- | ----------------------------------------------- |
 | `train_set_path` | String | | No | Path to the file containing the test set |
-|models_folder` | String | | No | Path to the folder where the classifiers will be saved as *joblib* files |
-|'hyper_sector' | String | *None* | Yes | Path to the *yaml* file containing the hyperparameters to be used in the sector classification |
+|`models_folder` | String | | No | Path to the folder where the classifiers will be saved as *joblib* files |
+|`hyper_sector` | String | *None* | Yes | Path to the *yaml* file containing the hyperparameters to be used in the sector classification |
 | `hyper_family_per_sector` | Int | *None* | Yes | Path to *yaml* file containing hyperparameters (sorted by sector) to be used in the family classification |
 | `--force` | Flag (Boolean) | False | Yes | When a *yaml* file containing the hyperparameters for family classifications is filled in, one or more sectors may be missing. In this case, and if this flag appears in the command, the algorithm will launch the selection of hyperparameters by cross-validation for the sectors concerned.|
 

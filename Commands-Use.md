@@ -108,8 +108,8 @@ Test a model.
 | Option | Type | Default | Optional | Definition |
 | ------------------------- | -------------- | ----------------- | -------- | --------------------------------------------------------------- |
 | `test_set_path` | String | | No | Path to the file containing the test set |
-|models_folder` | String | | No | Path to the folder where the classifiers are saved as *joblib* files |
-|'stats_folder` | String | | No | Path to the folder where the statistics will be saved |
+|`models_folder` | String | | No | Path to the folder where the classifiers are saved as *joblib* files |
+|`stats_folder` | String | | No | Path to the folder where the statistics will be saved |
 | `n_families` | Integer | 5 | No | Number of families to predict. |
 | `--force` |Flag (Boolean) | False | Yes | Sometimes the database contains products belonging to sectors that have not been taken into account in the training (because they are not present). In this case, if this flag does not appear in the command, the algorithm stops.|
 

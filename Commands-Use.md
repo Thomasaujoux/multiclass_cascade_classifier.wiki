@@ -13,6 +13,9 @@ You will need to generate and install the package by following [these instructio
 | Command | File | Function |
 | -------- | -------- | --------------------------------------------------------------------------|
 | Split | split.py | Split the dataset into a training set and a test set. |
+| Train | train.py | Train a model. |
+| Test | test.py | Test a model. |
+| Predict | predict.py | Test a model. |
 
 ### Split
 

@@ -140,8 +140,8 @@ Test a model.
 | Option | Type | Default | Optional | Definition |
 | ------------------------- | -------------- | ----------------- | -------- | --------------------------------------------------------------- |
 | `prediction_set_path` | String | | No | Path to file containing test set |
-|'models_folder` | String | | No | Path to the folder where the classifiers are saved as *joblib* files |
-|'predicted_set_path` | String | | No | Path to the folder where the statistics will be saved. |
+|`models_folder` | String | | No | Path to the folder where the classifiers are saved as *joblib* files |
+|`predicted_set_path` | String | | No | Path to the folder where the statistics will be saved. |
 | `n_families` | Integer | 5 | No | Number of families to predict. |
 
 #### Appel

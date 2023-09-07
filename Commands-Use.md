@@ -43,7 +43,7 @@ Here the console should ask the user to enter the various options. Simply press 
 They can also be entered directly on the command line.
 
 ```bash
-python split.py --data_file_path "../data/oqali_produit_02-14-2022.csv" --train_file "../data/train_split.csv" --test_file "../data/test_split.csv" --test_size 20
+py split.py --data_file_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/data/merged_final.csv" --train_file "./data/train_split.csv" --test_file "./train_test/test_split.csv" --test_size 20
 ```
 
 ## Train
@@ -82,7 +82,7 @@ Here the console should ask the user to enter the various options. Simply press 
 They can also be entered directly on the command line.
 
 ```bash
-python train.py --train_set_path "../data/train_split.csv" --models_folder "../data/models_folder/" --hyper_sector "../data/hyper_sector.yaml" --hyper_family_per_sector "../data/hyper-family.yaml" --force
+python train.py --train_set_path "./train_test/test_split.csv" --models_folder "./models/" --force
 ```
 
 As this command has options that are not required, it is also possible to leave certain hyperparameters blank:

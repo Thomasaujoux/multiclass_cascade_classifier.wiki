@@ -43,7 +43,7 @@ Here the console should ask the user to enter the various options. Simply press 
 They can also be entered directly on the command line.
 
 ```bash
-py split.py --data_file_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/data/merged_final.csv" --train_file "./data/train_split.csv" --test_file "./train_test/test_split.csv" --test_size 20
+py split.py --data_file_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/data/merged_final.csv" --train_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/train_split.csv" --test_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/test_split.csv" --test_size 20
 ```
 
 ## Train
@@ -82,7 +82,7 @@ Here the console should ask the user to enter the various options. Simply press 
 They can also be entered directly on the command line.
 
 ```bash
-python train.py --train_set_path "./train_test/test_split.csv" --models_folder "./models/" --force
+python train.py --train_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/train_split.csv" --models_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/models/" --force
 ```
 
 As this command has options that are not required, it is also possible to leave certain hyperparameters blank:
@@ -123,7 +123,7 @@ Here the console should ask the user to enter the various options. Simply press 
 You can also enter them directly on the command line.
 
 ```bash
-python test.py --test_set_path "../data/test_split.csv" --models_folder "../data/models_folder/" --stats_folder "../data/stats_folder" --n_families 5 --force
+py test.py --test_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/test_split.csv" --models_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/models/" --stats_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/metrics" --n_families 5 --force
 ```
 
 ## Predict

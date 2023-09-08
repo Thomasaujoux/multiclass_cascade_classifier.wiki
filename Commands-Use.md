@@ -154,5 +154,5 @@ Here the console should ask the user to enter the various options. Simply press 
 You can also enter them directly on the command line.
 
 ```bash
-python test.py --prediction_set_path "../data/test_split.csv" --models_folder "../data/models_folder/" --predicted_set_path "../data/predictions.csv" --n_families 5
+py predict.py --prediction_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/test_split.csv" --models_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/models/" --predicted_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/models/predict_out/predictions.csv" --n_families 2
 ```

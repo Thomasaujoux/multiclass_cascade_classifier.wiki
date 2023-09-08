@@ -82,7 +82,7 @@ Here the console should ask the user to enter the various options. Simply press 
 They can also be entered directly on the command line.
 
 ```bash
-python train.py --train_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/train_split.csv" --models_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/models/" --force
+py train.py --train_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/train_split.csv" --models_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/models/" --force
 ```
 
 As this command has options that are not required, it is also possible to leave certain hyperparameters blank:

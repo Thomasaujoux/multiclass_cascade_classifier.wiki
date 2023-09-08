@@ -123,7 +123,7 @@ Here the console should ask the user to enter the various options. Simply press 
 You can also enter them directly on the command line.
 
 ```bash
-py test.py --test_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/test_split.csv" --models_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/models/" --stats_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/metrics" --n_families 5 --force
+py test.py --test_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/test_split.csv" --models_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/models/" --metrics_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/metrics/" --n_families 5 --force
 ```
 
 ## Predict

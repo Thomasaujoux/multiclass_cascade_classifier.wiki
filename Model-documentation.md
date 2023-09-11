@@ -26,7 +26,7 @@ A file initializes variables that can be used by the entire file:
     * `raw_folder`: to the raw data folder.
     * `interim_folder`: to the pre-processed data folder.
     * `processed_folder` : to the vectorised data folder.
-    * predicted_folder` : to the predicted data folder.
+    * `predicted_folder` : to the predicted data folder.
     * `split_folder` : to the train/test partitioning statistics folder (no longer used).
     * `clf_folder` : to the classification reports folder.
     * `models_folder`: to the folder where trained models are stored.
@@ -49,10 +49,10 @@ At the start of each file, variables are initialised whose purpose will be to be
     * `path_chargement` and `file_chargement`: path to the data to be loaded.
     * `path_backup` and `file_backup`: path to the data to be backed up.
     * `path_model` and `file_model_famille`: path to models.
-    * product_frac`: if you wish to work on a restricted portion of the dataset (by default, 1).
+    * `product_frac`: if you wish to work on a restricted portion of the dataset (by default, 1).
 * Pre-processing management
     * `no_preprocessing`: `True` if no preprocessing, `False` otherwise.
-    * digit`: `True` if digits are removed, `False` otherwise.
+    * `digit`: `True` if digits are removed, `False` otherwise.
 * Vectorisation management:
     * `tfidf`: `True` if vectorisation via tf-idf, `False` otherwise (no longer used).
 * Algorithm management
@@ -68,7 +68,7 @@ The utils folder contains nine modules.
 * *ExcelModule.py* whose functions manage the passage of data contained in `pandas.DataFrame` into *.xslx* files
 * *LogJournal.py* containing a class for saving logs
 * *TrainPredictModule.py* with functions for training, prediction, etc.
-*VectorizationModule.py* whose functions manage vectorisation
+* *VectorizationModule.py* whose functions manage vectorisation
 
 ## Execution
 

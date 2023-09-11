@@ -4,7 +4,7 @@ This documentation is for anyone who wants to understand how the code is constru
 
 ## Préambule
 
-Les fonctions du module [*Skeleton.py*](https://al-dev.versailles-grignon.inra.fr/oqali/automatisation-apprentissage/-/blob/master/src/oqlassif/Skeleton.py) prennent en entrée des chaines de caractères contenant le chemin vers les fichiers *csv* qui contiennent les données. Elles s'occupent de les charger, de les convertir en *DataFrame*, puis de les sauvegarder à nouveau dans des fichiers *csv*.
+Les fonctions du module [*Skeleton.py*] prennent en entrée des chaines de caractères contenant le chemin vers les fichiers *csv* qui contiennent les données. Elles s'occupent de les charger, de les convertir en *DataFrame*, puis de les sauvegarder à nouveau dans des fichiers *csv*.
 
 ## Preamble
 

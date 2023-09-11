@@ -51,19 +51,9 @@ The commands call the functions in the *Skeleton.py* module.
 
 | **Fonctions scripts utilisées** | **Rôle**                         | **Note**                                                             |
 |---------------------------------|----------------------------------|----------------------------------------------------------------------|
-| _check_predict_                 | Vérification des variables       |                                                                      |
-| _load_data_                     | Chargement des données           | Fichier _csv_.                                                       |
-| _prepare_data_                  | Préparation des données          | Prétraitement et vectorisation                                       |
-| _predict_data_                  | Prédiction des secteurs/familles |                                                                      |
-| _add_flags_                     | Ajout d'un drapeau               | "A vérifier" si les probabilités sont en dessous d'un certain seuil. |
-| _save_data_                     | Sauvegarde des données           | Fichier _csv_.                                                       |
-
-
-| **Script functions used** | **Role** | **Note** |
-|---------------------------------|----------------------------------|----------------------------------------------------------------------|
-| _check_predict_ | Checking variables | |
-| Load_data_ | File _csv_.                                                       |
-| Prepare_data_ | Preprocessing and vectorisation |
-| _predict_data_ | Prediction of sectors/families |
-| _add_flags_ | Add a "To be checked" flag if probabilities are below a certain threshold. |
-| _save_data_ | Save data | File _csv_.                                                       |
+| _check_predict_                 | Checking variables       |                                                                      |
+| _load_data_                     | Loading data           | File _csv_.                                                      |
+| _prepare_data_                  | Data preparation          | Pre-processing and vectorisation                                       |
+| _predict_data_                  | Sector/family prediction |                                                                      |
+| _add_flags_                     | Adding a flag               | "A vérifier" if the probabilities are below a certain threshold.  |
+| _save_data_                     | Data backup           | File _csv_.                                                       |

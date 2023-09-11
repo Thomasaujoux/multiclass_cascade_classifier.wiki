@@ -1,6 +1,6 @@
 # Commands: use cases
 
-Commands are located in the *Commands* folder. You need to be in the folder to run them.
+You can use your commands anywhere in your command line.
 
 This documentation is intended for those who want to use the commands.
 

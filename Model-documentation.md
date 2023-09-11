@@ -10,49 +10,53 @@
 A file initializes variables that can be used by the entire file:
 
 * the names of the database fields
-    * `columns`: all the fields the model needs (sector, family, brand, label, etc.)
-    * `id_sector`: the column corresponding to the Oqali sector of the products
-    * `id_family`: the column corresponding to the Oqali family of products
-    * product_id`: the column corresponding to the Oqali product id
-    * `columns_X`: the fields corresponding to the product description
-    * `columns_text`: the product text fields (`sales_name`, `libel`, `libel_precision`) which will be pre-processed
-    * `columns_binary` : the binary fields of the product (`id_mode_conservation`)
-    * `columns_frozen`: the frozen fields (`id_marque`) which contain the words spared by pre-processing when they appear in the text fields
-    * `file_number`: added to the file name to make it easier to find files from one classifier to another
+    * `columns`: all the fields the model needs (sector, family, brand, label, etc.).
+    * `id_sector`: the column corresponding to the sector of the products.
+    * `id_family`: the column corresponding to the family of products.
+    * `product_id`: the column corresponding to the product id.
+    * `columns_group_pre`: the fields corresponding to help for the group by operation.
+    * `columns_ingredient_pre`: the fields corresponding to the product ingredients.
+    * `columns_text_pre`: the product text fields (`sales_name`, `libel`, `libel_precision`) which will be pre-processed.
+    * `columns_X`: the fields corresponding to the product description.
+    * `columns_text`: the product text fields (`sales_name`, `libel`, `libel_precision`) which will be pre-processed.
+    * `columns_binary` : the binary fields of the product (`id_mode_conservation`).
+    * `columns_frozen`: the frozen fields (`id_marque`) which contain the words spared by pre-processing when they appear in the text fields, this field won't be use in the latest version.
+
 * Paths to file folders in the source code
-    * `raw_folder`: to the raw data folder
-    * `interim_folder`: to the pre-processed data folder
-    * `processed_folder` : to the vectorised data folder
-    * predicted_folder` : to the predicted data folder
-    * `split_folder` : to the train/test partitioning statistics folder (no longer used)
-    * `clf_folder` : to the classification reports folder
-    * `models_folder`: to the folder where trained models are stored
-    * `logs_folder`: folder where logs are stored
+    * `raw_folder`: to the raw data folder.
+    * `interim_folder`: to the pre-processed data folder.
+    * `processed_folder` : to the vectorised data folder.
+    * predicted_folder` : to the predicted data folder.
+    * `split_folder` : to the train/test partitioning statistics folder (no longer used).
+    * `clf_folder` : to the classification reports folder.
+    * `models_folder`: to the folder where trained models are stored.
+    * `logs_folder`: folder where logs are stored.
+
 * The file base
-    * `oqali_product_raw`: name of the file containing the raw data
-    * `oqali_product_interim`: name of the file containing the raw data
-    * `oqali_produit_processed` file
-    * `models_file`
-    * `clf_file`
-    * `model_logs_file`: file that keeps track of logs
-    * `model_cascade_logs_file`
+    * `oqali_product_raw`: name of the file containing the raw data.
+    * `oqali_product_interim`: name of the file containing the raw data.
+    * `oqali_produit_processed` file.
+    * `models_file`.
+    * `clf_file`.
+    * `model_logs_file`: file that keeps track of logs.
+    * `model_cascade_logs_file`.
 
 #### Parameter variables
 
 At the start of each file, variables are initialised whose purpose will be to be transformed into parameters when the library is developed.
 
 * Data management
-    * `path_chargement` and `file_chargement`: path to the data to be loaded
-    * `path_backup` and `file_backup`: path to the data to be backed up
-    * `path_model` and `file_model_famille`: path to models
+    * `path_chargement` and `file_chargement`: path to the data to be loaded.
+    * `path_backup` and `file_backup`: path to the data to be backed up.
+    * `path_model` and `file_model_famille`: path to models.
     * product_frac`: if you wish to work on a restricted portion of the dataset (by default, 1).
 * Pre-processing management
-    * `no_preprocessing`: `True` if no preprocessing, `False` otherwise
-    * digit`: `True` if digits are removed, `False` otherwise
+    * `no_preprocessing`: `True` if no preprocessing, `False` otherwise.
+    * digit`: `True` if digits are removed, `False` otherwise.
 * Vectorisation management:
-    * `tfidf`: `True` if vectorisation via tf-idf, `False` otherwise (no longer used)
+    * `tfidf`: `True` if vectorisation via tf-idf, `False` otherwise (no longer used).
 * Algorithm management
-    * `sector`: True if training and predicting sectors, False otherwise
+    * `sector`: True if training and predicting sectors, False otherwise.
     * `classifier_type`: several types of classifier have been tested, this variable allows you to switch from one to another without any problem.
 
 ## Utils

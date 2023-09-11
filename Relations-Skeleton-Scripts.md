@@ -2,10 +2,6 @@
 
 This documentation is for anyone who wants to understand how the code is constructed.
 
-## Préambule
-
-Les fonctions du module *Skeleton.py* prennent en entrée des chaines de caractères contenant le chemin vers les fichiers *csv* qui contiennent les données. Elles s'occupent de les charger, de les convertir en *DataFrame*, puis de les sauvegarder à nouveau dans des fichiers *csv*.
-
 ## Preamble
 
 The functions in the *Skeleton.py* module take as input strings of characters containing the path to the *csv* files containing the data. They load the data, convert it into *DataFrame*, then save it again in *csv* files.

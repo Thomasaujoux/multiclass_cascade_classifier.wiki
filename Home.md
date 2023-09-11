@@ -10,7 +10,7 @@ Unless otherwise stated, this documentation is aimed in particular at people fam
 
 - [Project architecture](Package-Architecture)
 
-- Some [examples](Package Examples) of using the package
+- Some [examples](Package-Examples) of using the package
 
 - The [relations](Relations-Skeleton-Scripts) between the [*Scripts.py*] and [*Skeleton.py*] modules.
 

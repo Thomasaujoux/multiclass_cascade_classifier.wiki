@@ -12,7 +12,7 @@ Unless otherwise stated, this documentation is aimed in particular at people fam
 
 - Some [examples](Package-Examples) of using the package
 
-- The [relations](Relations-Skeleton-Scripts) between the [*Scripts.py*] and [*Skeleton.py*] modules.
+- The [relations](Relations-Skeleton-Scripts) between the *Scripts.py* and *Skeleton.py* modules.
 
 ## General documentation
 

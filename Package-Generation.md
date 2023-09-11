@@ -2,12 +2,14 @@
 
 ## Preamble
 
-You can see in the *Commands* folder that the commands files include this line :
+To download the package, you can use the same command as for other packages:
 
-```python
-from Skeleton import split, train, test, predict
+```bash
+pip install multiclass_cascade_classifier
 ```
+___
 
+Now you can import and use the modules in this package!
 
 ## Presentation
 

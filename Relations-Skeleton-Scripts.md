@@ -4,17 +4,17 @@ This documentation is for anyone who wants to understand how the code is constru
 
 ## Préambule
 
-Les fonctions du module [*Skeleton.py*] prennent en entrée des chaines de caractères contenant le chemin vers les fichiers *csv* qui contiennent les données. Elles s'occupent de les charger, de les convertir en *DataFrame*, puis de les sauvegarder à nouveau dans des fichiers *csv*.
+Les fonctions du module *Skeleton.py* prennent en entrée des chaines de caractères contenant le chemin vers les fichiers *csv* qui contiennent les données. Elles s'occupent de les charger, de les convertir en *DataFrame*, puis de les sauvegarder à nouveau dans des fichiers *csv*.
 
 ## Preamble
 
-The functions in the [*Skeleton.py*] module take as input strings of characters containing the path to the *csv* files containing the data. They load the data, convert it into *DataFrame*, then save it again in *csv* files.
+The functions in the *Skeleton.py* module take as input strings of characters containing the path to the *csv* files containing the data. They load the data, convert it into *DataFrame*, then save it again in *csv* files.
 
-The functions in the [*Scripts.py*] module take *DataFrame* files as input and return them as output.
+The functions in the *Scripts.py* module take *DataFrame* files as input and return them as output.
 
-The functions in the [*Skeleton.py*] module call the functions in the [*Scripts.py*] module, supplying them with the *DataFrame* they have converted from the *csv* files.
+The functions in the *Skeleton.py* module call the functions in the *Scripts.py* module, supplying them with the *DataFrame* they have converted from the *csv* files.
 
-The [commands] call the functions in the [*Skeleton.py*] module.
+The commands call the functions in the *Skeleton.py* module.
 
 ### _split_
 

@@ -16,7 +16,7 @@ This is where the user wishes to partition their dataset into a training set and
 
 #### Arguments
 
-python
+```python
 data_file_path = "../data/oqali_product_02-14-2022.csv"
 train_file = "../data/train_split.csv"
 test_file = "../data/test_split.csv"

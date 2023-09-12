@@ -146,7 +146,7 @@ N_max = 5
 - `csv_test_in` is the path to the file containing the training set.
 - `models_folder` is the path to the folder where the *joblib* files are saved.
 - `metrics_folder` is the path to the folder where the generated statistics will be saved.
-- N_max is the number of families to predict for each product.
+- `N_max` is the number of families to predict for each product.
 
 Note that if the *metrics_folder* folder does not exist, it will be created and if it is empty, the files it contains will be deleted.
 

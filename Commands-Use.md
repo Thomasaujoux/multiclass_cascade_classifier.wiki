@@ -45,6 +45,7 @@ They can also be entered directly on the command line.
 ```bash
 py split.py --data_file_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/data/merged_final.csv" --train_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/train_split.csv" --test_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/test_split.csv" --test_size 20
 ```
+py split.py --data_file_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/auchan/data/merged_final.csv" --train_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/auchan/train_test/train_split.csv" --test_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/auchan/train_test/test_split.csv" --test_size 20
 
 ## Train
 
@@ -84,6 +85,8 @@ They can also be entered directly on the command line.
 ```bash
 py train.py --train_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/train_split.csv" --models_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/models/" --force
 ```
+
+py train.py --train_set_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/auchan/train_test/train_split.csv" --models_folder "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/auchan/models/" --force
 
 As this command has options that are not required, it is also possible to leave certain hyperparameters blank:
 

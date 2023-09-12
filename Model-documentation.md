@@ -2,7 +2,61 @@
 
 ## Architecture
 
-!!!!! à compléter !!!!!!!
+    ├── LICENSE
+    ├── README.md
+    ├── datas
+    │   ├── interim        <- Pre-processed data
+    │   ├── processed      <- Vectorised data, ready to use
+    │   ├── raw            <- Original raw data
+    │   └── out
+    │       ├── clf        <- Classification ratio and confusion matrices
+    │       └── predicted  <- Predicted data
+    │
+    ├── models             <- Trained models
+    │
+    ├── notebooks          <- Notebooks Jupyter
+    │       
+    ├── reports            <- Generated analysis as HTML, PDF, LaTeX, etc.
+    │   └── figures        <- Generated graphics and figures
+    │
+    ├── requirements.txt   <- Required libraries
+    │
+    ├── setup.py           <- makes project pip installable (pip install -e .) so
+    │					src can be imported
+    └── src                <- Code source du projet
+        ├── __init__.py    <- Makes src a Python module
+        │
+        ├── data           <- Scripts for downloading and pre-processing data
+        │   ├── split.py
+        │   └── make_dataset.py
+        │
+        ├── features       <- Scripts for vectorising data
+        │   ├── build_features.py
+        │   └── build_features_split.py
+        │
+        ├── models         <- Scripts for training and using models
+        │   ├── train_model.py
+        │   ├── predict_model.py
+        │   ├── train _cascade.py
+        │   ├── predict_cascade.py
+        │   ├── train_cascade_proba_multi.py
+        │   └── predict_cascade_proba_multi.py
+        │
+        ├── visualization  <- Scripts for analysing results
+        │   ├── visualize.py
+        │   ├── visualize_cascade.py
+        │   └── ctfidf.py
+        │── utils          <- The modules used by the model
+        │   ├── CSVModule.py
+        │   ├── ctfidf.py
+        │   ├── DataChargement.py
+        │   ├── DataFrameNormalizer.py
+        │   ├── DataSauvegarde.py
+        │   ├── ExcelModule.py
+        │   ├── LogJournal.py
+        │   ├── TrainPredictModule.py
+        │   └── VectorizationModule.py
+        └── variable.py    <- Contains general variables
 
 ## Variables
 
@@ -33,9 +87,9 @@ A file initializes variables that can be used by the entire file:
     * `logs_folder`: folder where logs are stored.
 
 * The file base
-    * `oqali_product_raw`: name of the file containing the raw data.
-    * `oqali_product_interim`: name of the file containing the raw data.
-    * `oqali_produit_processed` file.
+    * `product_raw`: name of the file containing the raw data.
+    * `product_interim`: name of the file containing the raw data.
+    * `produit_processed` file.
     * `models_file`.
     * `clf_file`.
     * `model_logs_file`: file that keeps track of logs.

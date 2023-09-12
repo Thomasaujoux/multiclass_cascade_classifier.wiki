@@ -25,8 +25,8 @@ test_size = 20 # Default value
 
 - `data_file_path` is the path to the file containing the raw data.
 - `train_file` is the path to the file where the training set will be saved.
-- test_file` is the path to the file where the test set will be saved.
-- test_size` is the size of the test set (in %).
+- `test_file` is the path to the file where the test set will be saved.
+- `test_size` is the size of the test set (in %).
 
 #### Execution
 

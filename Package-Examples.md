@@ -91,7 +91,7 @@ The algorithm will :
 
 #### Arguments
 
-python
+```python
 train_csv = "../data/train_split.csv"
 models_folder = "../data/models_folder/"
 yaml_sector_in = "../data/hyper-sector.yaml"
@@ -136,7 +136,7 @@ This is where the user wants to test the classifiers they have previously traine
 
 #### Arguments
 
-python
+```python
 csv_test_in = "../data/test_split.csv"
 models_folder = "../data/models_folder/"
 metrics_folder = "../data/metrics_folder/"

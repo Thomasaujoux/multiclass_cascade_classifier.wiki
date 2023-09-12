@@ -184,7 +184,7 @@ N_max = 5
 - `csv_predict_in` is the path to the file containing the training set.
 - `models_folder` is the path to the folder where the *joblib* files are saved.
 - `csv_predict_out` is the path to the file where the generated predictions will be saved.
-- N_max is the number of families to predict for each product.
+- `N_max` is the number of families to predict for each product.
 
 #### Execution
 

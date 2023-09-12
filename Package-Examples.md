@@ -174,7 +174,7 @@ This is where the user wants to predict the sectors and families in a prediction
 
 #### Arguments
 
-python
+```python
 csv_predict_in = "../data/test_split.csv"
 models_folder = "../data/models_folder/"
 csv_predict_out = "../data/predictions.csv"

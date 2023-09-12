@@ -45,6 +45,8 @@ They can also be entered directly on the command line.
 ```bash
 py split.py --data_file_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/data/merged_final.csv" --train_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/train_split.csv" --test_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/test_split.csv" --test_size 20
 ```
+classifier-split --data_file_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/data/merged_final.csv" --train_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/train_split.csv" --test_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/examples/train_test/test_split.csv" --test_size 20
+
 py split.py --data_file_path "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/auchan/data/merged_final.csv" --train_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/auchan/train_test/train_split.csv" --test_file "C:/Users/Thomas Aujoux/Documents/GitHub/multiclass_cascade_classifier/auchan/train_test/test_split.csv" --test_size 20
 
 ## Train

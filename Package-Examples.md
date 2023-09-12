@@ -59,7 +59,7 @@ The algorithm will :
 
 #### Arguments
 
-python
+```python
 train_csv = "../data/train_split.csv" file
 models_folder = "../data/test/models_folder/"
 ```

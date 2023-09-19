@@ -18,8 +18,9 @@ Unless otherwise stated, this documentation is aimed in particular at people fam
 
 The following pages are intended for those who are less familiar with Python and wish to use the package.
 
-- How to [generate and use](Package-Generation) the package
-- How to launch [commands](Commands-Use)
+- What [type of data](data-type) should be used?
+- How to [generate and use](Package-Generation) the package?
+- How to launch [commands](Commands-Use)?
 
 ## External documentation
 

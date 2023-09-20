@@ -2,8 +2,10 @@
 
 ## Presentation
 
-| Module | Goal                                                  |
-| -------------------------- | -------------------------------------------------------- |
+This part concerns the type of data that can be presented to the package. All these rules must be respected to obtain good results. The input table must be in this form :
+
+| Code_produit | Secteur | Famille | Nom | Denomination_de_vente | Conservation | Ingredient |
+| -------------------------- | --------------------- | -------------------------- |  -------------------------- |  -------------------------- |  -------------------------- |  -------------------------- |
 Skeleton.py | Skeleton functions (same arguments as commands) | Scripts.py | Scripts functions (called by skeleton functions) | Scripts.py
 | Scripts.py | Scripts functions (called by skeleton functions) |
 | Variables.py | Variables |

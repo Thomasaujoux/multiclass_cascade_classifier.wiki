@@ -6,7 +6,7 @@ This part concerns the type of data that can be presented to the package. All th
 
 | Code_produit | Secteur | Famille | Nom | Denomination_de_vente | Conservation | Ingredient |
 | - | - | - | - |  -| - | - |
-Skeleton.py | Skeleton functions (same arguments as commands) | Scripts.py | Scripts functions (called by skeleton functions) | Scripts.py
+|Skeleton.py | Skeleton functions (same arguments as commands) | Scripts.py | Scripts functions (called by skeleton functions) | Scripts.py
 | Scripts.py | Scripts functions (called by skeleton functions) |
 | Variables.py | Variables |
 | ClassifierHelper.py | Loading & saving classifiers | DataFrameNormalizer.py

@@ -9,4 +9,3 @@ This part concerns the type of data that can be presented to the package. All th
 | Must be unique for each product and must be a str | Can take any shape it wants | Can take any shape it wants |  |  |  | One ingredient per line and the rest of the table is copied for each line of the same product |
 |  |  |  | The values "Nan" are replaced by "nul" and "error", "bug" or " " are replaced by "de". | The values "Nan" are replaced by "nul" and "error", "bug" or " " are replaced by "de". | The values "Nan" are replaced by "nul" and "error", "bug" or " " are replaced by "de". | The values "Nan" are replaced by "nul" and "error", "bug" or " " are replaced by "de". |
 | No accents | No accents | No accents | No accents | No accents | No accents | No accents |
-| No accents | No accents | No accents | No accents | No accents | No accents | No accents |
